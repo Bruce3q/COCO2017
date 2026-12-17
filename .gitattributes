@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.pt binary
+*.gz binary
+*.pptx binary
+*.png binary
+*.bundle binary
+# Preserve historical evidence and the hashes of the original manifests.
+provenance/manifests/** -text
+experiments/** -text
+configs/** -text

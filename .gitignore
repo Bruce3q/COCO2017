@@ -1,0 +1,16 @@
+# Local COCO data, environments and runtime output
+/datasets/
+/.envs/
+/.venv/
+/Ultralytics/
+/runs/
+/reproduction_runs/
+/source_snapshot/
+__pycache__/
+*.py[cod]
+*.cache
+*.part
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

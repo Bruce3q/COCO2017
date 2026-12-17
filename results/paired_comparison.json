@@ -1,0 +1,55 @@
+{
+  "primary_seed": 42,
+  "change": {
+    "parameter": "scale",
+    "E0": 0.5,
+    "E2": 0.7
+  },
+  "source_commit": "579d9c5e51fb40c7e70dce5a8a9417a33a1d52c6",
+  "training_images": 118287,
+  "training_epochs": 30,
+  "validation_images": 5000,
+  "train_manifest_sha256": "d5b6899ef8099618729ae73c1684665a15f8d8abdddf0ba3e0bc24facf5190c7",
+  "val_manifest_sha256": "3a7b119ff56acaf82531be7b4047b34932b3771f6f27e78b0731a1a086a98d4f",
+  "pairs": [
+    {
+      "seed": 42,
+      "E0": {
+        "metrics_percent": {
+          "AP": 23.598102,
+          "AP50": 34.895032,
+          "AP75": 25.418722,
+          "AP_S": 10.800383,
+          "AP_M": 25.804652,
+          "AP_L": 33.594267
+        },
+        "checkpoint_sha256": "4ad4adf4993bcaff380ad129e2e3f15a1f340ca1b27d235b1c87d9a68100b7a3",
+        "evaluation": "experiments/E0-s42/eval/metrics.json",
+        "resumed_after_epochs": []
+      },
+      "E2": {
+        "metrics_percent": {
+          "AP": 24.978257,
+          "AP50": 36.304763,
+          "AP75": 27.090996,
+          "AP_S": 11.979732,
+          "AP_M": 28.229254,
+          "AP_L": 36.723042
+        },
+        "checkpoint_sha256": "df7524051d3f6bc8fa6b578b7f2f4b14effa374f1615d9cd4dea82f7f5afc63d",
+        "evaluation": "experiments/E2-s42/eval/metrics.json",
+        "resumed_after_epochs": [
+          2
+        ]
+      },
+      "E2_minus_E0_pp": {
+        "AP": 1.380155,
+        "AP50": 1.409731,
+        "AP75": 1.672274,
+        "AP_S": 1.179349,
+        "AP_M": 2.424602,
+        "AP_L": 3.128775
+      }
+    }
+  ]
+}
